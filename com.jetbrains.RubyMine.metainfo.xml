@@ -2,7 +2,7 @@
 <component type="desktop-application">
   <id>com.jetbrains.RubyMine</id>
   <metadata_license>CC-BY-SA</metadata_license>
-  <project_license>LicenseRef-proprietary</project_license>
+  <project_license>LicenseRef-proprietary=https://www.jetbrains.com/legal/docs/toolbox/license/</project_license>
   <name>RubyMine</name>
   <summary>Enjoy first-class support for Ruby 2.x and Rails 6.x, Sinatra, React, Angular, Puppet, Docker, and more</summary>
   <description>
@@ -18,14 +18,27 @@
   <developer_name>JetBrains s.r.o.</developer_name>
   <screenshots>
     <screenshot type="default">
-      <image type="source">https://www.jetbrains.com/ruby/img/screenshots/tools_integration@2x.png</image>
+      <image type="source">https://resources.jetbrains.com/help/img/idea/2026.3/rm_new_ui_overview.png</image>
+      <caption>RubyMine interface overview</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://resources.jetbrains.com/help/img/idea/2026.3/rm_new_ui_dark_theme.png</image>
+      <caption>Dark theme</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://resources.jetbrains.com/help/img/idea/2026.3/rm_new_ui_light_theme.png</image>
+      <caption>Light theme</caption>
     </screenshot>
   </screenshots>
   <update_contact>sakcheen+flathub_AT_gmail.com</update_contact>
   <content_rating type="oars-1.1"/>
   <releases>  
-    <release version="2024.3.5" date="2025-03-14">
+    <release version="2026.3.0.1" date="2026-11-24">
+         <url type="details">https://youtrack.jetbrains.com/articles/RUBY-A-220365405</url>
          <description></description>  
+    </release>  
+    <release version="2024.3.5" date="2025-03-14">
+         <description/>  
     </release>  
     <release version="2024.3.4" date="2025-02-28">
          <description/>  
