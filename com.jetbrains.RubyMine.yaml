@@ -32,10 +32,10 @@ modules:
       - cat idea.properties | tee -a ${FLATPAK_DEST}/bin/idea.properties
     sources:
       - type: extra-data
-        url: https://download.jetbrains.com/ruby/RubyMine-2026.3.1.tar.gz
+        url: https://download.jetbrains.com/ruby/RubyMine-2026.3.2.tar.gz
         filename: rubymine.tar.gz
-        sha256: e57a9b824b7876ff80024355ff3165c535440647ca3cc25692515fd8573327a1
-        size: 1256487676
+        sha256: 6f5ea2b3c3863d823bc18ba5378487b5bb74c28a827a254ba43c78106149834d
+        size: 1296369100
         only-arches:
           - x86_64
         x-checker-data:
@@ -43,10 +43,10 @@ modules:
           code: RM
           is-main-source: true
       - type: extra-data
-        url: https://download.jetbrains.com/ruby/RubyMine-2026.3.1-aarch64.tar.gz
+        url: https://download.jetbrains.com/ruby/RubyMine-2026.3.2-aarch64.tar.gz
         filename: rubymine.tar.gz
-        sha256: 7565a17b67f6baa8d009f6a429c40a3087993c6bb0fff75b410d3fc77ba2f9bc
-        size: 1270282115
+        sha256: e70786807733b8789e5486d364e3f8eee3cf2261fe3e40340ba01754d174ffc3
+        size: 1309469959
         only-arches:
           - aarch64
         x-checker-data:
